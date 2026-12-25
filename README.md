@@ -57,6 +57,28 @@ If Windows says `MSVCP140.dll` or `VCRUNTIME140.dll` is missing, install Microso
 > [!WARNING]
 > Only download RUM from this page. Copies from other places may have been changed.
 
+
+# My FPS results
+
+**PC:** NVIDIA GeForce RTX 5070, AMD Ryzen 7 9800X3D
+
+| When (2026) | What was running | Result |
+|---|---|---|
+| Dec 16-19 | 1440p, several longer sessions | Typically 29-37 FPS, some with 8-9 stutters a minute |
+| Dec 20 | 1440p, 40 FPS cap | 40 FPS, right at the cap |
+| Session read on Dec 23 | RHI's neural rendering switched on partway | Dropped from about 40 to 29 FPS |
+| Recording session, before Dec 24 | 40 FPS cap, lower graphics settings, no RHI or mods, slower recording build | 40 FPS in lighter scenes, 38 in busy ones, 34.5 in very busy ones |
+| Dec 24 timing test | Graphics timing on, Kerosene and Kerosene Multi loaded | 35.7 FPS on average, with 721 long frames of about 100 ms |
+
+## How to read these
+
+- The sessions had different settings, mods, scenes and program versions, so they can't be compared with each other to show that one version is faster.
+- The 40 FPS cap hid anything above 40 in some sessions.
+- The recording build and the graphics timing both cost some FPS.
+- Without the long frames, the Dec 24 test would have averaged about 42 FPS. That is an estimate, not a measurement.
+- There are no results for RUM 1.01, or for the fixed Automatic resolution in the game.
+
+
 ## Questions
 
 **Why is the game program still called `vodka.exe`?**
