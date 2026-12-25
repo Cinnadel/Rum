@@ -1,0 +1,19 @@
+[package]
+name = "larp-formats"
+description = "Platform-level data formats: texture layouts, compressed textures, audio codecs."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+build = "build.rs"
+links = "larp_formats_cpp"
+
+[dependencies]
+fast-bcpack.workspace = true
+
+[build-dependencies]
+cc = "1"
+
+[lints]
+workspace = true
